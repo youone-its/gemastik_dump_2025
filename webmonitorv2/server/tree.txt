@@ -1,0 +1,6 @@
+.
+├── package.json
+├── package-lock.json
+└── tree.txt
+
+0 directories, 3 files

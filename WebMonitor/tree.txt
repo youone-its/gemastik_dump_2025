@@ -1,0 +1,103 @@
+.
+├── attached_assets
+│   └── Pasted--title-Website-Dashboard-Pemantau-description-Dashboard-web-responsif-untuk-memantau--1754749440045_1754749440045.txt
+├── client
+│   ├── index.html
+│   └── src
+│       ├── App.tsx
+│       ├── components
+│       │   ├── dashboard
+│       │   │   ├── camera-feed-widget.tsx
+│       │   │   ├── device-status-widget copy.tsx
+│       │   │   ├── device-status-widget.tsx
+│       │   │   ├── gps-map-widget.tsx
+│       │   │   ├── stats-cards.tsx
+│       │   │   └── types.ts
+│       │   ├── layout
+│       │   │   └── header.tsx
+│       │   └── ui
+│       │       ├── accordion.tsx
+│       │       ├── alert-dialog.tsx
+│       │       ├── alert.tsx
+│       │       ├── aspect-ratio.tsx
+│       │       ├── avatar.tsx
+│       │       ├── badge.tsx
+│       │       ├── breadcrumb.tsx
+│       │       ├── button.tsx
+│       │       ├── calendar.tsx
+│       │       ├── card.tsx
+│       │       ├── carousel.tsx
+│       │       ├── chart.tsx
+│       │       ├── checkbox.tsx
+│       │       ├── collapsible.tsx
+│       │       ├── command.tsx
+│       │       ├── context-menu.tsx
+│       │       ├── dialog.tsx
+│       │       ├── drawer.tsx
+│       │       ├── dropdown-menu.tsx
+│       │       ├── form.tsx
+│       │       ├── hover-card.tsx
+│       │       ├── input-otp.tsx
+│       │       ├── input.tsx
+│       │       ├── label.tsx
+│       │       ├── menubar.tsx
+│       │       ├── navigation-menu.tsx
+│       │       ├── notification-banner.tsx
+│       │       ├── pagination.tsx
+│       │       ├── popover.tsx
+│       │       ├── progress.tsx
+│       │       ├── radio-group.tsx
+│       │       ├── resizable.tsx
+│       │       ├── scroll-area.tsx
+│       │       ├── select.tsx
+│       │       ├── separator.tsx
+│       │       ├── sheet.tsx
+│       │       ├── sidebar.tsx
+│       │       ├── skeleton.tsx
+│       │       ├── slider.tsx
+│       │       ├── switch.tsx
+│       │       ├── table.tsx
+│       │       ├── tabs.tsx
+│       │       ├── textarea.tsx
+│       │       ├── toaster.tsx
+│       │       ├── toast.tsx
+│       │       ├── toggle-group.tsx
+│       │       ├── toggle.tsx
+│       │       └── tooltip.tsx
+│       ├── hooks
+│       │   ├── use-mobile.tsx
+│       │   ├── use-toast.ts
+│       │   └── use-websocket.tsx
+│       ├── index.css
+│       ├── lib
+│       │   ├── queryClient.ts
+│       │   └── utils.ts
+│       ├── main.tsx
+│       └── pages
+│           ├── dashboard.tsx
+│           ├── not-found.tsx
+│           ├── tutorial
+│           │   └── [topic].tsx
+│           └── tutorial.tsx
+├── components.json
+├── drizzle.config.ts
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── replit.md
+├── server
+│   ├── index.ts
+│   ├── routes.ts
+│   ├── storage.ts
+│   ├── systeminfo.ts
+│   ├── system_status_linux.py
+│   ├── system_status.py
+│   └── vite.ts
+├── shared
+│   └── schema.ts
+├── tailwind.config.ts
+├── tree.txt
+├── tsconfig.json
+└── vite.config.ts
+
+13 directories, 87 files

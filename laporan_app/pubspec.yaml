@@ -1,0 +1,49 @@
+name: laporan_app
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10+1
+  shared_preferences: ^2.3.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  path_provider: ^2.1.3
+  open_filex: ^4.3.2
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.svg
+    - assets/users.json
+    - assets/back.svg
+    - assets/bluetooth.svg
+    - assets/camera.svg
+    - assets/map.svg
+    - assets/clear.svg
+    - assets/cloudy.svg
+    - assets/drizzle.svg
+    - assets/rain.svg
+    - assets/thunderstorm.svg
+    - assets/cloud_cross.svg
+    - assets/login.svg
+    - assets/wifi.svg
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
